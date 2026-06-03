@@ -6,11 +6,12 @@
         android:label="cppcEngine"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.App">
+        android:extractNativeLibs="true"
+        android:theme="@style/Theme.AppTheme">
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.App">
+            android:theme="@style/Theme.AppTheme">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
